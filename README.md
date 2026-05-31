@@ -1,55 +1,36 @@
-# webapp_skill
+This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
-このリポジトリは、ワークショップで `skill` を使いながら Web アプリ作りを進めるためのサンプルです。
+## Getting Started
 
-## まず知っておくこと
+First, run the development server:
 
-この workshop では、最初から全部を自分で書くよりも、`skill` にやりたいことを伝えながら進める使い方を想定しています。
+```bash
+npm run dev
+# or
+yarn dev
+# or
+pnpm dev
+# or
+bun dev
+```
 
-`skill` は、作業の進め方を助けるためのガイドや補助機能です。  
-まずは「何を作りたいか」「次に何をしたいか」を短く伝えるところから始めてください。
+Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-## skill の使い方
+You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
-基本は、やりたいことを日本語でそのまま伝えれば大丈夫です。
+This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
-例:
+## Learn More
 
-- 「プロフィール画面を追加したい」
-- 「投稿一覧をカード風にしたい」
-- 「このボタンをもっと目立つデザインにしたい」
-- 「localStorage に保存できるようにしたい」
-- 「今のコードを初心者向けに説明して」
+To learn more about Next.js, take a look at the following resources:
 
-必要なら、使いたい skill 名を一緒に書いても構いません。
+- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
+- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
 
-例:
+You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
 
-- 「`frontend-design` を使ってトップページを見やすくして」
-- 「`nextjs-workshop-sns` を使って、SNS っぽい投稿画面を作りたい」
+## Deploy on Vercel
 
-## workshop でのおすすめの使い方
+The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
-1. まずは作りたい画面や機能を 1 つだけ決める
-2. その内容を短い日本語で伝える
-3. 返ってきた内容を見て、足したい点や直したい点を続けて伝える
-4. 一度にたくさん頼まず、小さく区切って進める
-
-## コツ
-
-- 「何をしたいか」が入っていれば十分です
-- 困ったら「初心者向けに説明して」と付けると進めやすくなります
-- 見た目を整えたいときは、画面名と雰囲気を一緒に伝えると伝わりやすいです
-
-例:
-
-- 「新規投稿ページを、やさしい雰囲気で見やすくしたい」
-- 「マイページを SNS っぽくしたい」
-
-## 迷ったとき
-
-何から始めればよいか分からないときは、まず次のように聞いてください。
-
-- 「この workshop では次に何を作るのがおすすめ？」
-- 「進めやすい順番で作業を分けて」
-- 「今の状態から、次にやることを 3 つ出して」
+Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
